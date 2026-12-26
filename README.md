@@ -1,6 +1,6 @@
 # Hi, I'm Shivesh
 
-I build computer vision that runs on phones, in real time and without a server. I'm an M.S. student in Electrical and Computer Engineering at the University of Washington and a former Senior Software Engineer at Nokia. My interests are edge AI, self-driving systems and drones.
+I'm an M.S. student in Electrical and Computer Engineering at the University of Washington and a former Senior Software Engineer at Nokia. I build software and machine learning systems, from production backends to real-time computer vision. My interests include edge AI, self-driving systems and drones.
 
 **I'm looking for Summer 2027 machine learning and software engineering internships.**
 
