@@ -40,7 +40,7 @@ Built with Python, llama.cpp, SQLite, LangChain and FastAPI.
 
 ### [EDA_Agent](https://github.com/ndremferraz/EDA_Agent): LLM agent for circuit schematics (team project)
 
-An agent that builds KiCad schematics from a written request. Made with [@ndremferraz](https://github.com/ndremferraz), who hosts the repo. My work includes the first evaluation agent, the 50-task generator and the web UI.
+Turns a written request into a KiCad circuit schematic. The agent controls KiCad through an MCP server: it looks up parts, places and wires them, then runs an electrical rules check to catch mistakes. We tested two approaches, ReAct and plan-and-replan, on a set of 50 tasks. A web UI shows each tool call live next to a preview of the schematic. Made with [@ndremferraz](https://github.com/ndremferraz), who hosts the repo.
 
 Built with Python, MCP and KiCad.
 
