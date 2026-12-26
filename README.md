@@ -2,7 +2,7 @@
 
 I'm an M.S. student in Electrical and Computer Engineering at the University of Washington and a former Senior Software Engineer at Nokia. I build software and machine learning systems, from production backends to real-time computer vision. I'm interested in edge AI and backend software.
 
-**I'm looking for Summer 2027 machine learning and software engineering internships.**
+**I'm looking for Summer 2027 machine learning and software engineering internships.** You can reach me on [LinkedIn](https://www.linkedin.com/in/shivesh-srivastava).
 
 ## Projects
 
@@ -18,7 +18,7 @@ Built with C++, Android, JNI, LiteRT, OpenCL and OpenCV.
 
 ### [WalkWithMe](https://github.com/shiveshsrivastava/WalkWithMe): walk-signal assistant for visually impaired pedestrians
 
-An offline pipeline that detects when you reach a crosswalk, finds the pedestrian signal and reads it as walk, don't walk or countdown. In a daytime test at one crossing kept out of training, it found all 16 walk signals with no false "walk" calls. On recorded video, a Pixel 9 Pro XL averages 53 fps overall and 34 fps near the curb. Solo course project and research prototype.
+An offline pipeline that detects when you reach a crosswalk, finds the pedestrian signal and reads it as walk, don't walk or countdown. In a daytime test at one crossing kept out of training, it found all 16 walk signals with no false "walk" calls. On recorded video, a Pixel 9 Pro XL averages 53 fps overall and 34 fps near the curb. The public datasets I trained on overlapped between their training and test splits, so I grouped 7,570 images into 2,592 unique photos and split them again. Solo course project and research prototype.
 
 Built with Python, PyTorch, YOLO26n, MobileNetV3 and LiteRT.
 
@@ -52,10 +52,12 @@ Built with Python, MCP and KiCad.
 ## Education
 
 - M.S. in Electrical and Computer Engineering, University of Washington, graduating June 2028
-- B.E., NIE/VTU
+- M.E. in Computer Science and Engineering, Thapar University (TIET), 2022
+- B.E. in Computer Science and Engineering, NIE, Visvesvaraya Technological University, 2020
 
 ## Skills
 
-- **Languages:** Python, C++, Java
-- **ML and CV:** PyTorch, OpenCV, scikit-learn, YOLO, LiteRT
-- **Systems:** Android, JNI, OpenCL, Linux, Kubernetes, Prometheus
+- **Languages:** Python, C++, Java, SQL
+- **ML and CV:** PyTorch, OpenCV, scikit-learn, YOLO, LiteRT, RAG, LangChain, llama.cpp
+- **Backend and infrastructure:** Kafka, FastAPI, Docker, Kubernetes, Jenkins, Prometheus, JUnit
+- **Systems:** Android, JNI, OpenCL, Linux
