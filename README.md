@@ -2,7 +2,7 @@
 
 I build computer vision that runs on phones, in real time and without a server. I'm an M.S. student in Electrical and Computer Engineering at the University of Washington and a former Senior Software Engineer at Nokia. My interests are edge AI, self-driving systems and drones.
 
-**I'm looking for a Summer 2027 machine learning internship, ideally in on-device ML or computer vision.**
+**I'm looking for Summer 2027 machine learning and software engineering internships, ideally in on-device ML or computer vision.**
 
 ## Projects
 
