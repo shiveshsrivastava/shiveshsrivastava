@@ -46,7 +46,7 @@ Built with Python, MCP and KiCad.
 
 ## Experience
 
-- **Nokia, Senior Software Engineer** (intern from July 2021, full-time from June 2022, left in 2026): built and tested production Java backend features for a large distributed system, worked on performance with Kubernetes and Prometheus, and trained interns and new engineers.
+- **Nokia, Senior Software Engineer** (intern from July 2021, full-time July 2022 – August 2026): built and tested production Java backend features for a large distributed system, worked on performance with Kubernetes and Prometheus, and trained interns and new engineers.
 - **Nature Conservation Foundation, Machine Learning Intern**: detected tigers and leopards in camera trap images with YOLO and SIFT at 94% accuracy, fine-tuning from pretrained weights.
 
 ## Education
